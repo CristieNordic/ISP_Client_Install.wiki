@@ -2,7 +2,7 @@
 Easy Deployment tool for IBM Storage Spectrum Protect Suite and Cristie Software.
 
 **DESCRIPTION**
-       This script will help you to easy deploy IBM Spectrum Protect Clients such
+This script will help you to easy deploy IBM Spectrum Protect Clients such
 
        * Backup-Archive Client
        * Data Protection for Microsoft Exchange
@@ -15,6 +15,7 @@ Easy Deployment tool for IBM Storage Spectrum Protect Suite and Cristie Software
 **CONFIGURATION**
        For configure the default values go though the settings.json file with a standard text editor such Notepad.
        Change each value that fits you such following lines where you can change isp.corp.com to your ISP Server Address.
+
         "IspServerSettings" : [
          {
             "tcpServerAddress" : "isp.corp.com",
@@ -23,8 +24,8 @@ Easy Deployment tool for IBM Storage Spectrum Protect Suite and Cristie Software
             "sslPort" : "1543"
          },
 
-       And for Nodename you can change section if you want to use Default hostname, do you want to add a suffix to your nodename,
-       Do you want to generate a password or sett it on your own. And you can also add the suffix for Exchange nodes and SQL nodes.
+And for Nodename you can change section if you want to use Default hostname, do you want to add a suffix to your nodename,
+Do you want to generate a password or sett it on your own. And you can also add the suffix for Exchange nodes and SQL nodes.
 
        "NodeSettings" : [
         {
