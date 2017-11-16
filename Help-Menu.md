@@ -3,11 +3,13 @@ Easy Deployment tool for IBM Storage Spectrum Protect Suite and Cristie Software
 
 **DESCRIPTION**
        This script will help you to easy deploy IBM Spectrum Protect Clients such
+
        * Backup-Archive Client
        * Data Protection for Microsoft Exchange
        * Data Protection for Microsoft SQL Server
 
        And also Cristie Software Product
+
        * Cristie TBMR
 
 **CONFIGURATION**
