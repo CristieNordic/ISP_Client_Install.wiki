@@ -1,1 +1,1 @@
-Welcome to the ISP_Client_Install wiki!
+Welcome to the OpenSource project where we try to automate the installation of IBM Spectrum Protect
